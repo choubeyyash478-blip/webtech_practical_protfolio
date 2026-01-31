@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show/hide and toggle</title>
+    <style>
+        #content {
+            padding:15px;
+            background-color: aqua;
+            margin : 12px;
+        }
+        .highlight{
+            background-color: yellow;
+            border: 2px solid black;
+        }
+        button{
+            padding: 6px 12px;
+            margin:12px;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1>show/hide and toggle class demo</h1>
+    <button onclick="toggleVisibility()">Show/hide</button>
+     <button onclick="togglehighlight()">toggle</button>
+     <div id="content">this content can be shown and hidden too:</div>
+     <script>
+     function toggleVisibility(){
+        let box=document.getElementById("content");
+        if(box.style.display==="none"){
+            box.style.display="block"; //show
+        }
+        else{
+            box.style.display="none";  //hide
+        }
+     }
+
+     function togglehighlight(){
+        let box=document.getElementById("content");
+        box.classList.toggle("highlight");
+     }
+     </script>
+</body>
+</html>

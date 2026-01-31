@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM VALIDATION</title>
+</head>
+<body>
+    <h1>form validation</h1>
+    <form onsubmit="return validateForm()">
+        Name:<br>
+        <input type="text" id="name" oninput="checkName()">
+        <p id="nameMsg" class="msg"></p>
+        Email:<br>
+        <input type="text" id="email" oninput="checkEmail()">
+        <p id="emailMsg" class="msg"></p>
+        <button types="submit">submit</button>
+    </form>
+    <script>
+        //   using oninput
+        function checkName(){
+            let name=document.getElementById("name").value;
+            if(name.length<3){
+                document.getElementById("nameMsg").innerHTML="Name must be atleast three letters";
+
+            }
+            else{
+                 document.getElementById("nameMsg").innerHTML="";
+            }
+        }
+        function checkEmail(){
+            let email=document.getElementById("email").value;
+            let pattern=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+            if(!pattern.test(email)){
+                        document.getElementById("emailMsg").innerHTML="Invalid email format";
+            }
+                 else{
+                 document.getElementById("nameMsg").innerHTML="";
+            }
+        }
+        // using onsubmit
+        function validateForm(){
+            let name=document.getElementById("name").value;
+              let email=document.getElementById("email").value;
+               if(name.length<3){
+                document.getElementById("nameMsg").innerHTML="Name must be atleast three letters";
+                    return false;
+            }
+            let pattern=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+              if(!pattern.test(email)){
+                        document.getElementById("emailMsg").innerHTML="Invalid email format";
+                        return ;
+            }
+            alert("form submitted");
+            return true;
+        }
+    </script>
+</body>
+</html>

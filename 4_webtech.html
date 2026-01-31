@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html forms </title>
+</head>
+
+<body>
+    <form action="/submit-page" method="post">
+        <p>fill the following form</p>
+        <label for="fname">FIRST NAME:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">LAST NAME:</label><br>
+        <input type="text" id="lname" name="lname"><br>
+        <p>Chose your most favorite language</p>
+        <input type="radio" id="python" name="fav_language" value="python"><br>
+        <label for="python">Python</label><br>
+        <input type="radio" id="c" name="fav_language" value="c"><br>
+        <label for="c">C </label><br>
+        <input type="radio" id="java" name="fav_language" value="java"><br>
+        <label for="Java">Java</label><br>
+        <p>Select your preffered subjects</p>
+        <input type="checkbox" id="sub1" name="sub1" value="maths">
+        <label for="sub1">MATHS</label><br>
+        <input type="checkbox" id="sub2" name="sub2" value="Physics">
+        <label for="sub1">PHYSICS</label><br>
+        <input type="checkbox" id="sub3" name="sub3" value="chemistry">
+        <label for="sub1">CHEMISTRY</label><br>
+        <p>Enter your Dream company to work with</p>
+        <select id="company" name="company">
+            <option value="APPLE">APPLE</option>
+            <option value="GOOGLE">GOOGLE</option>
+            <option value="META">META</option>
+            <option value="other">OTHER</option>
+        </select><br>
+        <input type="submit" value="submit"> <br>
+        <input type="reset" value="reset">
+    </form>
+    <p>
+        <bold>IF YOU CLICK SUBMIT BUTTON THE FORM WILL BE SUBMITTED</bold>
+        <bold> IF YOU CLICK RESET BUTTON THE FORM WILL RESET </bold>
+    </p>
+</body>
+
+</html>

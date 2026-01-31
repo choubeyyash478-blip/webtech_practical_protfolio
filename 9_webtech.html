@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Web Page</title>
+
+  <style>
+    
+    :root {
+      --primary-color: #0077cc;
+      --light-gray: #f5f5f5;
+      --text-color: #333;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: var(--text-color);
+      background-color: var(--light-gray);
+    }
+
+    header {
+      background: var(--primary-color);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    nav {
+      background: #005fa3;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem 1rem;
+      display: block;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    main {
+      padding: 1.5rem;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    article {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    @media (min-width: 600px) {
+      nav {
+        justify-content: space-around;
+      }
+
+      main {
+        padding: 2rem 4vw;
+      }
+
+      .content {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      article {
+        flex: 1 1 45%;
+      }
+    }
+    @media (min-width: 900px) {
+      header {
+        text-align: left;
+        padding: 1.5rem 4vw;
+      }
+
+      nav {
+        justify-content: flex-end;
+      }
+
+      .content {
+        flex-wrap: nowrap;
+      }
+
+      article {
+        flex: 1 1 30%;
+      }
+
+      main {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Responsive Web Page</h1>
+    <p>Mobile-first, flexible, and beautiful</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <div class="content">
+      <article>
+        <h2>Flexible Layout</h2>
+        <p>
+          This layout starts simple on small screens and grows with your device. We use
+          percentages, rem, and vw/vh units for smooth scaling.
+        </p>
+      </article>
+
+      <article>
+        <h2>Mobile First</h2>
+        <p>
+          The design starts with mobile users in mind, then progressively enhances for
+          larger screens using media queries.
+        </p>
+      </article>
+
+      <article>
+        <h2>Easy to Customize</h2>
+        <p>
+          Adjust the color scheme, font sizes, and breakpoints to fit your brand and audience.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 My Responsive Web Page
+  </footer>
+</body>
+</html>

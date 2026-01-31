@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>events</title>
+</head>
+<body>
+    <h1>event listener demo</h1>
+    <button id="addBtn">ADD MOUSE CLICK LISTENER</button>
+  <button id="removeBtn">REMOVE MOUSE CLICK LISTENER</button>
+  <div id="box">Click me!</div>
+  <p id="keyoutput">Press any key...</p>
+  <script>
+    function boxclicked(){
+        alert("Box clicked!");
+    }
+    // add listener
+    document.getElementById("addBtn").addEventListener("click",function(){
+        document.getElementById("box").addEventListener("click",boxclicked);
+        alert("Mouse click listener added");
+    });
+    // remove listener
+      document.getElementById("removeBtn").addEventListener("click",function(){
+        document.getElementById("box").addEventListener("click",boxclicked);
+        alert("Mouse click listener remove");
+    });
+    // keyboard listener
+    document.addEventListener("keydown",function(event){
+        document.getElementById("keyoutput").innerHTML="key pressed:" + event.key;
+    })
+  </script>
+</body>
+</html>

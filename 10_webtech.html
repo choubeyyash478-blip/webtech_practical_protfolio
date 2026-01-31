@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Div and Span Layout Example</title>
+ <style>
+   /* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+/* Header styling */
+.header {
+  background-color: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.header .tagline {
+  display: block;
+  font-size: 1.2em;
+  color: #e0ffe0;
+}
+
+/* Navigation bar styling */
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+  text-align: center;
+}
+.nav-item {
+  display: inline-block;
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+}
+.nav-item:hover {
+  background-color: #575757;
+}
+
+/* Content area styling */
+.content {
+  display: flex;
+  margin: 20px;
+}
+.sidebar {
+  width: 25%;
+  background-color: #f1f1f1;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+}
+.main {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+}
+.highlight {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+ </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="header">
+    <h1>My Website</h1>
+    <span class="tagline">Learn. Code. Grow.</span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <span class="nav-item">Home</span>
+    <span class="nav-item">About</span>
+    <span class="nav-item">Services</span>
+    <span class="nav-item">Contact</span>
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="content">
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Useful links and resources.</p>
+    </div>
+
+    <div class="main">
+      <h2>Welcome to My Website</h2>
+      <p>This layout is built using <span class="highlight">div</span> and <span class="highlight">span</span> elements styled with CSS.</p>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <div class="footer">
+    <p>&copy; 2025 My Website</p>
+  </div>
+
+</body>
+</html>

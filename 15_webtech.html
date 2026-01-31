@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom manuplation</title>
+</head>
+<body>
+    <h1 id="title">ORIGINAL HEADING</h1>
+    <p class="info">THIS IS PARAGRAPH</p>
+    <button onclick="changecontent()">change content</button>
+    <div id="box" >THIS IS A BOX</div>
+    <script>
+        function changecontent(){
+            document.getElementById("title").innerHTML="UPDATED HEADING";
+
+            let para=document.querySelector(".info");
+            para.innerHTML="PARAGRAPH IS UPDATED";
+             
+            document.getElementById("box").innerHTML="box content changed";
+        }
+    </script>
+</body>
+</html>
